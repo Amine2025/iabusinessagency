@@ -55,10 +55,10 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               Échanger avec nous
             </p>
             <a
-              href="mailto:contact@iabusinessagency.com"
-              className="inline-block text-[16px] leading-[1.65] text-[#f1f5f9] hover:text-[#00f0ff] transition-colors break-all"
+              href="mailto:contact@iabusinessagency.fr"
+              className="inline-block text-[16px] font-bold leading-[1.65] text-[#f1f5f9] hover:text-[#00f0ff] transition-colors break-all"
             >
-              contact@iabusinessagency.com
+              contact@iabusinessagency.fr
             </a>
           </div>
         </div>

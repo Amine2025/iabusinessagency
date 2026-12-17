@@ -4,6 +4,7 @@
  */
 
 import { useState, useEffect, useCallback } from 'react';
+import { Download, X } from 'lucide-react';
 import { RoutePath, ROUTE_TITLES } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
@@ -36,6 +37,7 @@ export default function App() {
   const [currentPath, setCurrentPath] = useState<RoutePath>(() =>
     resolvePath(window.location.pathname)
   );
+  const [showTarDownload, setShowTarDownload] = useState(true);
 
   const navigate = useCallback((path: RoutePath) => {
     if (window.location.pathname !== path) {
@@ -81,6 +83,27 @@ export default function App() {
       <main className="flex-1">{renderPage()}</main>
       <Footer onNavigate={navigate} />
       <FloatingAgentWidget onNavigate={navigate} />
+
+      {showTarDownload && (
+        <div className="fixed bottom-5 left-5 z-40 inline-flex items-center rounded-[6px] bg-[#191d26] border border-[#00f0ff]/40 shadow-xl overflow-hidden">
+          <a
+            href="/ia-business-agency.tar"
+            download="ia-business-agency.tar"
+            className="inline-flex h-11 items-center gap-2 px-4 text-[13px] font-medium text-[#f1f5f9] hover:text-[#00f0ff] transition-colors whitespace-nowrap"
+          >
+            <Download className="h-4 w-4 text-[#00f0ff]" />
+            Télécharger le projet (.tar)
+          </a>
+          <button
+            type="button"
+            onClick={() => setShowTarDownload(false)}
+            aria-label="Masquer le bouton de téléchargement"
+            className="inline-flex h-11 w-9 items-center justify-center border-l border-white/10 text-[#9fa3a8] hover:text-white hover:bg-white/5 transition-colors"
+          >
+            <X className="h-3.5 w-3.5" />
+          </button>
+        </div>
+      )}
     </div>
   );
 }

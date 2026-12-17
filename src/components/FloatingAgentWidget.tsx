@@ -52,7 +52,7 @@ function getWidgetResponse(prompt: string): {
     };
   }
   return {
-    text: 'Notre équipe analyse votre projet sous 24h ouvrées. Vous pouvez détailler vos objectifs directement via notre formulaire ou nous écrire à contact@iabusinessagency.com.',
+    text: 'Notre équipe analyse votre projet sous 24h ouvrées. Vous pouvez détailler vos objectifs directement via notre formulaire ou nous écrire à contact@iabusinessagency.fr.',
     action: { label: 'Aller sur la page Contact', path: '/contact' },
   };
 }

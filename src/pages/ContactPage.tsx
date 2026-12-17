@@ -89,11 +89,11 @@ export const ContactPage: React.FC<ContactPageProps> = ({ onNavigate }) => {
                     Échanger avec nous
                   </p>
                   <a
-                    href="mailto:contact@iabusinessagency.com"
+                    href="mailto:contact@iabusinessagency.fr"
                     className="inline-flex items-center gap-2.5 text-[16px] text-[#f1f5f9] hover:text-[#00f0ff] transition-colors break-all"
                   >
                     <Mail className="h-4 w-4 text-[#00f0ff] shrink-0" />
-                    contact@iabusinessagency.com
+                    contact@iabusinessagency.fr
                   </a>
                 </div>
 

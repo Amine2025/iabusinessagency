@@ -148,10 +148,10 @@ export const Header: React.FC<HeaderProps> = ({ currentPath, onNavigate }) => {
               Échanger avec nous
             </p>
             <a
-              href="mailto:contact@iabusinessagency.com"
+              href="mailto:contact@iabusinessagency.fr"
               className="text-base text-[#f1f5f9] hover:text-[#00f0ff] transition-colors"
             >
-              contact@iabusinessagency.com
+              contact@iabusinessagency.fr
             </a>
           </div>
         </div>
