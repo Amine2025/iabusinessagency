@@ -1,0 +1,6 @@
+{
+  "name": "IA Business Agency",
+  "description": "Agents conversationnels intelligents, création de sites web haute conversion et automatisation IA pour TPE et PME.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
